@@ -2,7 +2,7 @@
 
 
 
-> **Note on data honesty:** This project uses a **simulated 120-order practice dataset** (Oct 1 – Dec 29, 2026, in PKR) created for learning and portfolio demonstration.
+> **Note:** This project uses a **simulated 120-order practice dataset** (Oct 1 – Dec 29, 2026, in PKR) created for learning and portfolio demonstration.
 
 ## Business Problem
 Analyze Q4 2026 sales across three Islamabad coffee shop branches (**Blue Area**, **F-7 Markaz**, and **DHA Phase 2**) to identify top-performing branches, compare category profit margins, and see where discounting erodes profitability.
